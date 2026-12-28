@@ -704,5 +704,70 @@ window.GUIDE_DATA = {
       image: "./locations/20_cementerio_colina.webp",
       description: "Wooden crosses lean on a windy rise above the valley. Mordecai Graves tends this ground, and every faction in Red Mesa has already sent someone here."
     }
+  ],
+  landmarks: [
+    {
+      id: "town",
+      title: "Red Mesa Town",
+      region: "Center of the Territory",
+      faction: "The Law — Sheriff Zeke Harlow",
+      description: "Main Street and its boardwalks sit under Sheriff Zeke Harlow's jurisdiction. Deputies walk the dust from the jail to the hotel, and every rider who means to stay the night eventually crosses this one street.",
+      image: "./locations/01_calle_principal_dia.webp",
+      imageAlt: "Main Street at Daybreak"
+    },
+    {
+      id: "saloon",
+      title: "The Golden Horseshoe Saloon",
+      region: "Heart of Town",
+      faction: "Neutral ground — Bart Delgado & Loretta Duval",
+      description: "Bart Delgado keeps the books and Loretta Duval keeps the room. Wagers, secrets, and unfinished duels all pass under the same lamps, because a divided town still needs one roof where a truce can last until the piano stops.",
+      image: "./locations/04_saloon_interior.webp",
+      imageAlt: "Interior of The Golden Horseshoe Saloon"
+    },
+    {
+      id: "depot",
+      title: "Ashford Railroad Depot",
+      region: "West-center, along the tracks",
+      faction: "Railroad Empire — Cornelius Ashford",
+      description: "Steam, hired guns, and a timetable that treats Red Mesa as a stop on the way to somewhere richer. Cornelius Ashford's depot is where the railroad's money, mercenaries, and survey maps first touch the valley.",
+      image: "./locations/09_estacion_tren.webp",
+      imageAlt: "Red Mesa Depot"
+    },
+    {
+      id: "canyons",
+      title: "Red Rock Canyons",
+      region: "Northern Mesas",
+      faction: "Contested ground — Takoda's hunting trails",
+      description: "Towering red mesas close the north road. Ambush trails cut between the buttes, and Takoda reads those tracks when a posse, a herd, or a rumor has gone missing above the town.",
+      image: "./locations/16_canon_roca_roja.webp",
+      imageAlt: "Red Rock Canyon"
+    },
+    {
+      id: "ranch",
+      title: "McAllister Ranch",
+      region: "Western Range",
+      faction: "McAllister Ranch — Gus & Abigail McAllister",
+      description: "Gus McAllister built this cattle empire when Red Mesa was little more than a water stop. Abigail now rides the fence lines herself, standing between the herd and a railroad that would rather buy the land than bargain for it.",
+      image: "./locations/14_rancho_hacienda.webp",
+      imageAlt: "McAllister Hacienda"
+    },
+    {
+      id: "mines",
+      title: "Silver Mines",
+      region: "Eastern Hills",
+      faction: "Contested claims",
+      description: "Silver veins in the eastern hills keep the town awake. Every new strike draws another crew, another hired gun, and another reason for the law, the railroad, and the gangs to argue over who owns the dark.",
+      image: "",
+      imageAlt: ""
+    },
+    {
+      id: "badlands",
+      title: "Outlaw Badlands",
+      region: "Southern Breaks",
+      faction: "Outlaw Gangs — Silas Kane & Rosalind Blackwood",
+      description: "South of the dry river, the ridges hide the camps of Silas \"Viper\" Kane and Rosalind \"Black Rose\" Blackwood. Stolen gold waits where the law rides slowly, and the badlands grow bolder with every missed patrol.",
+      image: "./locations/18_escondite_forajidos.webp",
+      imageAlt: "Outlaw Hideout"
+    }
   ]
 };

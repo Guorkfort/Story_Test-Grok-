@@ -48,16 +48,108 @@
         <p class="eyebrow">The Territory</p>
         <h2>World Guide</h2>
       </div>
-      <div class="world-layout">
-        <figure class="cover-frame">
-          <img src="./cover.jpg" alt="Cover art showing the nameless gunslinger and Scarlett Vance on a Red Mesa street" width="864" height="1152">
-        </figure>
-        <div class="world-copy">
-          <h3>Red Mesa, 1884</h3>
-          <p>Red Mesa sits where the canyon opens onto a single dusty street, a depot, and more claims than the law can watch. Gold still washes out of the creek after a hard rain, and every new strike draws another rider, another rumor, and another reason to draw. The town lives by water, cattle, and the next train — and by whoever is willing to hold a gun when those things are threatened.</p>
-          <p>Three powers now circle the same prize. Sheriff Zeke Harlow still wears the star. Cornelius Ashford means to lay track through the valley whether the ranchers agree or not. Beyond the red rock, Silas “Viper” Kane and Rosalind “Black Rose” Blackwood keep outlaw camps that grow bolder with every missed patrol. Between those camps and the badge stands The Golden Horseshoe, where the whole town still drinks under one roof.</p>
-        </div>
+      <div class="world-copy world-intro">
+        <h3>Red Mesa, 1884</h3>
+        <p>Red Mesa sits where the canyon opens onto a single dusty street, a depot, and more claims than the law can watch. Gold still washes out of the creek after a hard rain, and every new strike draws another rider, another rumor, and another reason to draw. The town lives by water, cattle, and the next train — and by whoever is willing to hold a gun when those things are threatened.</p>
+        <p>Three powers now circle the same prize. Sheriff Zeke Harlow still wears the star. Cornelius Ashford means to lay track through the valley whether the ranchers agree or not. Beyond the red rock, Silas “Viper” Kane and Rosalind “Black Rose” Blackwood keep outlaw camps that grow bolder with every missed patrol. Between those camps and the badge stands The Golden Horseshoe, where the whole town still drinks under one roof.</p>
       </div>
+
+      <div class="map-grid">
+        <div class="map-plate" id="frontier-map">
+          <svg class="map-svg" viewBox="0 0 1000 620" role="img" aria-label="Stylized map of Red Mesa and the surrounding frontier">
+            <rect class="mp-ground" x="0" y="0" width="1000" height="620"></rect>
+            <rect class="mp-neat" x="18" y="18" width="964" height="584"></rect>
+            <g class="mp-ticks" aria-hidden="true">
+              <path d="M60,18v8M120,18v8M180,18v8M240,18v8M300,18v8M360,18v8M420,18v8M480,18v8M540,18v8M600,18v8M660,18v8M720,18v8M780,18v8M840,18v8M900,18v8M960,18v8"></path>
+              <path d="M60,602v-8M120,602v-8M180,602v-8M240,602v-8M300,602v-8M360,602v-8M420,602v-8M480,602v-8M540,602v-8M600,602v-8M660,602v-8M720,602v-8M780,602v-8M840,602v-8M900,602v-8M960,602v-8"></path>
+              <path d="M18,70h8M18,130h8M18,190h8M18,250h8M18,310h8M18,370h8M18,430h8M18,490h8M18,550h8"></path>
+              <path d="M982,70h-8M982,130h-8M982,190h-8M982,250h-8M982,310h-8M982,370h-8M982,430h-8M982,490h-8M982,550h-8"></path>
+            </g>
+            <g class="mp-contour" aria-hidden="true">
+              <path d="M70,150 C140,110 210,128 250,168 C290,208 250,250 180,246 C110,242 40,196 70,150Z"></path>
+              <path d="M92,158 C148,128 206,142 236,174 C262,204 232,232 178,228 C124,224 70,192 92,158Z"></path>
+              <path d="M700,120 C770,86 860,104 900,150 C936,192 900,236 830,240 C760,244 680,196 700,120Z"></path>
+              <path d="M724,132 C778,106 848,120 878,156 C904,188 876,220 822,222 C768,224 708,184 724,132Z"></path>
+              <path d="M120,430 C190,400 280,418 310,470 C338,518 280,556 200,552 C124,548 70,500 120,430Z"></path>
+              <path d="M620,450 C700,418 820,436 860,490 C896,538 840,574 750,570 C664,566 560,516 620,450Z"></path>
+              <path d="M400,250 C470,220 560,236 590,280 C616,318 560,350 490,346 C424,342 360,300 400,250Z"></path>
+            </g>
+            <g class="mp-mesa" aria-hidden="true">
+              <path d="M78,168 L118,78 L168,168 Z"></path>
+              <path d="M150,172 L198,62 L258,172 Z"></path>
+              <path d="M246,170 L292,88 L346,170 Z"></path>
+              <path d="M620,166 L668,70 L728,166 Z"></path>
+              <path d="M710,170 L762,54 L828,170 Z"></path>
+              <path d="M812,168 L858,92 L910,168 Z"></path>
+              <path d="M118,78 L132,108 L118,112 Z" class="mp-mesa-cap"></path>
+              <path d="M198,62 L214,96 L198,100 Z" class="mp-mesa-cap"></path>
+              <path d="M762,54 L778,90 L762,94 Z" class="mp-mesa-cap"></path>
+            </g>
+            <g class="mp-badlands" aria-hidden="true">
+              <path d="M90,500 L130,456 L168,508 L210,448 L252,512"></path>
+              <path d="M300,528 L348,478 L392,534 L440,470 L488,530"></path>
+              <path d="M560,520 L610,468 L658,526 L710,462 L762,522"></path>
+              <path d="M790,508 L834,460 L878,514 L922,470"></path>
+            </g>
+            <path class="mp-river" d="M470,150 C490,210 455,250 482,300 C510,350 448,390 476,450 C498,496 450,530 468,575" aria-hidden="true"></path>
+            <path class="mp-rail" d="M48,352 C160,338 250,360 340,332 C430,304 470,348 520,328 C610,292 720,348 820,318 C880,300 930,322 968,310" aria-hidden="true"></path>
+            <g class="mp-rail-ticks" aria-hidden="true">
+              <path d="M90,346v12M140,344v12M190,348v12M240,354v12M290,348v12M340,332v12M390,318v12M440,322v12M490,338v12M540,324v12M590,312v12M640,318v12M690,332v12M740,336v12M790,324v12M840,314v12M890,312v12M940,316v12"></path>
+            </g>
+            <g class="mp-town" aria-hidden="true">
+              <rect x="468" y="292" width="28" height="18"></rect>
+              <rect x="502" y="286" width="34" height="22"></rect>
+              <rect x="542" y="296" width="24" height="16"></rect>
+              <rect x="478" y="316" width="22" height="14"></rect>
+              <rect x="508" y="314" width="30" height="16"></rect>
+            </g>
+            <g class="mp-ranch" aria-hidden="true">
+              <path d="M108,300 h70 v36 h-70 z"></path>
+              <path d="M108,300 l35,-22 l35,22"></path>
+            </g>
+            <g class="mp-mine" aria-hidden="true">
+              <path d="M812,286 l18,-28 l18,28 z"></path>
+              <path d="M836,292 l14,-22 l14,22 z"></path>
+            </g>
+            <g class="mp-rose" transform="translate(92 528)" aria-hidden="true">
+              <circle r="28"></circle>
+              <circle r="18"></circle>
+              <path class="fill" d="M0,-26 L6,-6 L0,0 L-6,-6 Z"></path>
+              <path d="M0,-26 L0,26 M-26,0 L26,0 M-16,-16 L16,16 M16,-16 L-16,16"></path>
+              <text x="0" y="-34" text-anchor="middle">N</text>
+            </g>
+            <g class="mp-title" aria-hidden="true">
+              <path d="M300,586 h90 M610,586 h90"></path>
+              <text x="500" y="591" text-anchor="middle">RED MESA — RED FRONTIER</text>
+            </g>
+            <g class="mp-legend" aria-hidden="true">
+              <path class="mp-rail" d="M742,548 h46"></path>
+              <text x="796" y="552">Railroad</text>
+              <path class="mp-river" d="M742,568 h46"></path>
+              <text x="796" y="572">Dry river</text>
+            </g>
+          </svg>
+          <div class="pins" id="map-pins">
+            <button class="pin" type="button" data-landmark="canyons" style="left:50%;top:18%" aria-pressed="false"><i></i><span>Red Rock Canyons</span></button>
+            <button class="pin" type="button" data-landmark="ranch" style="left:16%;top:50%" aria-pressed="false"><i></i><span>McAllister Ranch</span></button>
+            <button class="pin" type="button" data-landmark="depot" style="left:34%;top:54%" aria-pressed="false"><i></i><span>Ashford Depot</span></button>
+            <button class="pin capital" type="button" data-landmark="town" style="left:50%;top:48%" aria-pressed="true"><i></i><span>Red Mesa Town</span></button>
+            <button class="pin" type="button" data-landmark="saloon" style="left:58%;top:58%" aria-pressed="false"><i></i><span>Golden Horseshoe</span></button>
+            <button class="pin" type="button" data-landmark="mines" style="left:84%;top:46%" aria-pressed="false"><i></i><span>Silver Mines</span></button>
+            <button class="pin" type="button" data-landmark="badlands" style="left:50%;top:82%" aria-pressed="false"><i></i><span>Outlaw Badlands</span></button>
+          </div>
+        </div>
+        <aside class="place-card" id="place-card" aria-live="polite">
+          <p class="place-tag" id="place-region">Center of the Territory</p>
+          <h3 class="place-name" id="place-title">Red Mesa Town</h3>
+          <p class="place-faction"><b>Faction control</b> <span id="place-faction">The Law — Sheriff Zeke Harlow</span></p>
+          <p id="place-description">Main Street and its boardwalks sit under Sheriff Zeke Harlow's jurisdiction. Deputies walk the dust from the jail to the hotel, and every rider who means to stay the night eventually crosses this one street.</p>
+          <button class="place-thumb" id="place-thumb" type="button">
+            <img id="place-thumb-img" src="./locations/01_calle_principal_dia.webp" alt="Main Street at Daybreak" width="800" height="450">
+          </button>
+        </aside>
+      </div>
+      <p class="map-note">Select a marker to unfold its record.</p>
 
       <div class="faction-grid">
         <article class="faction-card law">
@@ -155,7 +247,7 @@
   <div id="lightbox" class="lightbox" hidden>
     <div class="modal-backdrop" data-close-lightbox></div>
     <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
-      <button class="modal-close" type="button" data-close-lightbox aria-label="Close location image">×</button>
+      <button class="modal-close" type="button" data-close-lightbox aria-label="Close enlarged image">×</button>
       <img id="lightbox-image" alt="">
       <div class="lightbox-copy">
         <h2 id="lightbox-title"></h2>

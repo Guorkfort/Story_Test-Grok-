@@ -27,6 +27,13 @@
   let activeCharacterIndex = 0;
   let activeLocationIndex = 0;
   let lastFocus = null;
+  const mapPins = Array.from(document.querySelectorAll(".pin"));
+  const placeRegion = document.getElementById("place-region");
+  const placeTitle = document.getElementById("place-title");
+  const placeFaction = document.getElementById("place-faction");
+  const placeDescription = document.getElementById("place-description");
+  const placeThumb = document.getElementById("place-thumb");
+  const placeThumbImg = document.getElementById("place-thumb-img");
 
   function displayName(character) {
     return character.nickname ? character.name + ' "' + character.nickname + '"' : character.name;
@@ -195,6 +202,53 @@
     }
   });
 
+  function landmarkById(id) {
+    return data.landmarks.find(function (landmark) {
+      return landmark.id === id;
+    });
+  }
+
+  function selectLandmark(id) {
+    const landmark = landmarkById(id);
+    if (!landmark) return;
+
+    mapPins.forEach(function (pin) {
+      pin.setAttribute("aria-pressed", pin.getAttribute("data-landmark") === id ? "true" : "false");
+    });
+
+    placeRegion.textContent = landmark.region;
+    placeTitle.textContent = landmark.title;
+    placeFaction.textContent = landmark.faction;
+    placeDescription.textContent = landmark.description;
+
+    if (landmark.image) {
+      placeThumb.hidden = false;
+      placeThumbImg.src = landmark.image;
+      placeThumbImg.alt = landmark.imageAlt;
+      placeThumb.setAttribute("data-location-image", landmark.image);
+    } else {
+      placeThumb.hidden = true;
+      placeThumbImg.removeAttribute("src");
+      placeThumbImg.alt = "";
+      placeThumb.removeAttribute("data-location-image");
+    }
+  }
+
+  mapPins.forEach(function (pin) {
+    pin.addEventListener("click", function () {
+      selectLandmark(pin.getAttribute("data-landmark"));
+    });
+  });
+
+  placeThumb.addEventListener("click", function () {
+    const image = placeThumb.getAttribute("data-location-image");
+    const index = data.locations.findIndex(function (location) {
+      return location.image === image;
+    });
+    if (index >= 0) openLocation(index);
+  });
+
   renderCast();
   renderLocations();
+  selectLandmark("town");
 })();
